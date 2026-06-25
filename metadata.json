@@ -1,0 +1,6 @@
+{
+  "name": "AI Mind Map Generator",
+  "description": "Convert pasted text or documents into structured, beautifully formatted mind maps automatically using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
